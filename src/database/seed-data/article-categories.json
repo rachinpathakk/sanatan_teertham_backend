@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Sanatan Dharma",
+    "slug": "sanatan-dharma",
+    "description": "Teachings and principles of Sanatan Dharma."
+  },
+  {
+    "name": "Hinduism",
+    "slug": "hinduism",
+    "description": "Hindu beliefs, practices and scriptures."
+  },
+  {
+    "name": "Hindu Philosophy",
+    "slug": "hindu-philosophy",
+    "description": "Darshanas and philosophical thought."
+  },
+  {
+    "name": "Spirituality",
+    "slug": "spirituality",
+    "description": "Meditation, devotion and inner life."
+  },
+  {
+    "name": "Culture and Traditions",
+    "slug": "culture-and-traditions",
+    "description": "Customs, festivals and cultural heritage."
+  },
+  {
+    "name": "Inspiring Thoughts",
+    "slug": "inspiring-thoughts",
+    "description": "Short reflections and inspiring thoughts."
+  },
+  {
+    "name": "Temple Heritage",
+    "slug": "temple-heritage",
+    "description": "The history and architecture of temples."
+  },
+  {
+    "name": "Personal Experiences",
+    "slug": "personal-experiences",
+    "description": "Experiences shared by devotees."
+  },
+  {
+    "name": "Stories",
+    "slug": "stories",
+    "description": "Stories related to Sanatan Dharma."
+  },
+  {
+    "name": "Our Mission and Journey",
+    "slug": "our-mission-and-journey",
+    "description": "The mission and journey of the trust."
+  }
+]

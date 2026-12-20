@@ -1,0 +1,21 @@
+# Never send secrets or local artefacts into the build context
+.env
+.env.*
+!.env.example
+node_modules
+dist
+coverage
+logs
+*.log
+.git
+.gitignore
+.idea
+.vscode
+.claude
+Dockerfile
+docker-compose*.yml
+README.md
+
+# Uploaded files (local storage driver): private documents and media, never in the image
+storage
+storage-test

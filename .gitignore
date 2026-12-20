@@ -1,0 +1,29 @@
+# Environment files hold secrets (NestJS Observe keys, JWT secrets, DB passwords)
+.env
+.env.*
+!.env.example
+!.env.test
+
+# Dependencies & build output
+node_modules
+dist
+*.tsbuildinfo
+
+# Tests
+coverage
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea
+.vscode/*
+!.vscode/extensions.json
+
+# Uploaded files (local storage driver): private trust documents, expense bills, media
+storage/
+storage-test/

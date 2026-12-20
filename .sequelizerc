@@ -1,0 +1,9 @@
+// Sequelize CLI paths. Migrations and seeders are plain CommonJS so they run
+// without a TypeScript build — in CI, in Docker, and against any environment.
+const path = require('node:path');
+
+module.exports = {
+  config: path.resolve('src', 'database', 'sequelize-cli.config.js'),
+  'migrations-path': path.resolve('src', 'database', 'migrations'),
+  'seeders-path': path.resolve('src', 'database', 'seeders'),
+};

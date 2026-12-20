@@ -1,0 +1,100 @@
+# Local stack: PostgreSQL + one-off migration job + API.
+#
+#   docker compose up -d postgres            # database only (run the API with npm)
+#   docker compose up --build                # full stack: postgres → migrate → api
+#   docker compose --profile test up -d postgres-test   # disposable test DB on :5433
+#
+# Values come from your shell or `.env` (compose reads it for ${...}). Nothing
+# here is a real credential; the defaults are for local use only.
+
+name: sanatan-teertham
+
+x-db-env: &db-env
+  DATABASE_HOST: postgres
+  DATABASE_PORT: 5432
+  DATABASE_NAME: ${DATABASE_NAME:-sanatan_teertham}
+  DATABASE_USERNAME: ${DATABASE_USERNAME:-sanatan}
+  DATABASE_PASSWORD: ${DATABASE_PASSWORD:-sanatan_dev_password}
+  DATABASE_SSL: ${DATABASE_SSL:-false}
+
+services:
+  postgres:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${DATABASE_NAME:-sanatan_teertham}
+      POSTGRES_USER: ${DATABASE_USERNAME:-sanatan}
+      POSTGRES_PASSWORD: ${DATABASE_PASSWORD:-sanatan_dev_password}
+    ports:
+      - '127.0.0.1:${DATABASE_PORT:-5432}:5432'
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U "$${POSTGRES_USER}" -d "$${POSTGRES_DB}"']
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  # Applies pending migrations and seeders, then exits. The API starts only if it succeeds,
+  # so schema changes never depend on application startup.
+  migrate:
+    build:
+      context: .
+      target: migrator
+    environment:
+      <<: *db-env
+      NODE_ENV: ${NODE_ENV:-development}
+      # Super admin seeding is skipped unless both variables are set (in your shell or .env).
+      SEED_SUPER_ADMIN_EMAIL: ${SEED_SUPER_ADMIN_EMAIL:-}
+      SEED_SUPER_ADMIN_PASSWORD: ${SEED_SUPER_ADMIN_PASSWORD:-}
+    command: ['sh', '-c', 'npm run migration:run && npm run seed:run']
+    depends_on:
+      postgres:
+        condition: service_healthy
+    restart: 'no'
+
+  api:
+    build:
+      context: .
+      target: production
+    restart: unless-stopped
+    environment:
+      <<: *db-env
+      NODE_ENV: ${NODE_ENV:-development}
+      PORT: 3000
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:5173}
+      SWAGGER_ENABLED: ${SWAGGER_ENABLED:-true}
+      JWT_ACCESS_SECRET: ${JWT_ACCESS_SECRET:?Set JWT_ACCESS_SECRET in .env}
+      JWT_REFRESH_SECRET: ${JWT_REFRESH_SECRET:?Set JWT_REFRESH_SECRET in .env}
+      JWT_ACCESS_EXPIRATION: ${JWT_ACCESS_EXPIRATION:-15m}
+      JWT_REFRESH_EXPIRATION: ${JWT_REFRESH_EXPIRATION:-7d}
+      LOG_LEVEL: ${LOG_LEVEL:-info}
+      LOG_PRETTY: 'false'
+      OBSERVE_APP_KEY: ${OBSERVE_APP_KEY:-}
+      OBSERVE_APP_SECRET: ${OBSERVE_APP_SECRET:-}
+    ports:
+      - '${API_PORT:-3000}:3000'
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+
+  # Isolated database for integration/e2e tests. tmpfs: wiped on every restart.
+  postgres-test:
+    image: postgres:17-alpine
+    profiles: ['test']
+    environment:
+      POSTGRES_DB: sanatan_teertham_test
+      POSTGRES_USER: sanatan_test
+      POSTGRES_PASSWORD: sanatan_test_password
+    ports:
+      - '127.0.0.1:5433:5432'
+    tmpfs:
+      - /var/lib/postgresql/data
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U sanatan_test -d sanatan_teertham_test']
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+volumes:
+  postgres-data:

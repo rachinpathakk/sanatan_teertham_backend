@@ -1,0 +1,62 @@
+[
+  {
+    "code": "LAND_PURCHASE",
+    "name": "Land Purchase",
+    "description": "Acquisition of land, registration and related statutory charges."
+  },
+  {
+    "code": "CONSTRUCTION",
+    "name": "Construction",
+    "description": "Civil and structural construction work."
+  },
+  {
+    "code": "ARCHITECTURE",
+    "name": "Architecture",
+    "description": "Architectural design, Vastu and Shilpa consultation, drawings and approvals."
+  },
+  {
+    "code": "MATERIALS",
+    "name": "Materials",
+    "description": "Stone, wood, metal and other building materials."
+  },
+  {
+    "code": "ELECTRICITY",
+    "name": "Electricity",
+    "description": "Electricity bills and electrical work."
+  },
+  {
+    "code": "WATER",
+    "name": "Water",
+    "description": "Water supply, bills and plumbing."
+  },
+  {
+    "code": "MAINTENANCE",
+    "name": "Maintenance",
+    "description": "Upkeep and repair of temples and facilities."
+  },
+  {
+    "code": "STAFF",
+    "name": "Staff",
+    "description": "Salaries and honoraria of staff and priests."
+  },
+  {
+    "code": "EDUCATION",
+    "name": "Education",
+    "description": "Religious education programmes and learning material."
+  },
+  {
+    "code": "EVENTS",
+    "name": "Events",
+    "description": "Festivals, gatherings and other events."
+  },
+  {
+    "code": "ADMINISTRATIVE",
+    "name": "Administrative",
+    "description": "Office, legal, audit and other administrative costs."
+  },
+  {
+    "code": "OTHER",
+    "name": "Other",
+    "description": "Approved expenses that fit no other category."
+  }
+]

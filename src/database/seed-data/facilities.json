@@ -1,0 +1,137 @@
+[
+  { "code": "BHAJAN_HALL", "name": "Bhajan Hall", "category": "SPIRITUAL" },
+  {
+    "code": "MEDITATION_SPACE",
+    "name": "Meditation Space",
+    "category": "SPIRITUAL"
+  },
+  {
+    "code": "RELIGIOUS_DISCOURSE_HALL",
+    "name": "Religious Discourse Hall",
+    "category": "SPIRITUAL"
+  },
+  { "code": "PRAYER_SPACE", "name": "Prayer Space", "category": "SPIRITUAL" },
+  {
+    "code": "PEACEFUL_DARSHAN_AREA",
+    "name": "Peaceful Darshan Area",
+    "category": "SPIRITUAL"
+  },
+  {
+    "code": "WEEKLY_SPIRITUAL_GATHERING",
+    "name": "Weekly Spiritual Gathering",
+    "category": "SPIRITUAL"
+  },
+
+  {
+    "code": "SANATAN_DHARMA_EDUCATION",
+    "name": "Sanatan Dharma Education",
+    "category": "EDUCATION"
+  },
+  {
+    "code": "HINDU_SCRIPTURE_TEACHING",
+    "name": "Hindu Scripture Teaching",
+    "category": "EDUCATION"
+  },
+  {
+    "code": "RELIGIOUS_KNOWLEDGE_SESSIONS",
+    "name": "Religious Knowledge Sessions",
+    "category": "EDUCATION"
+  },
+  {
+    "code": "CHILDRENS_CULTURAL_EDUCATION",
+    "name": "Children's Cultural Education",
+    "category": "EDUCATION"
+  },
+  {
+    "code": "WEEKLY_RELIGIOUS_LEARNING_PROGRAMME",
+    "name": "Weekly Religious Learning Programme",
+    "category": "EDUCATION"
+  },
+
+  { "code": "YOGA_SPACE", "name": "Yoga Space", "category": "WELLNESS" },
+  {
+    "code": "MEDITATION_AREA",
+    "name": "Meditation Area",
+    "category": "WELLNESS"
+  },
+  {
+    "code": "PEACEFUL_SEATING_AREAS",
+    "name": "Peaceful Seating Areas",
+    "category": "WELLNESS"
+  },
+  {
+    "code": "QUIET_REFLECTION_SPACES",
+    "name": "Quiet Reflection Spaces",
+    "category": "WELLNESS"
+  },
+
+  { "code": "WATER_POND", "name": "Water Pond", "category": "NATURE" },
+  {
+    "code": "FISH_POND",
+    "name": "Fish Pond",
+    "category": "NATURE",
+    "description": "Only where ecologically and ethically appropriate."
+  },
+  { "code": "GARDEN", "name": "Garden", "category": "NATURE" },
+  { "code": "GREEN_SPACES", "name": "Green Spaces", "category": "NATURE" },
+
+  { "code": "GAUSHALA", "name": "Gaushala", "category": "ANIMAL_CARE" },
+  { "code": "CATTLE_CARE", "name": "Cattle Care", "category": "ANIMAL_CARE" },
+  {
+    "code": "ANIMAL_WELFARE_FACILITIES",
+    "name": "Animal Welfare Facilities",
+    "category": "ANIMAL_CARE"
+  },
+
+  {
+    "code": "COMMUNITY_GATHERING_HALL",
+    "name": "Community Gathering Hall",
+    "category": "COMMUNITY"
+  },
+  {
+    "code": "FESTIVAL_CELEBRATION_AREA",
+    "name": "Festival Celebration Area",
+    "category": "COMMUNITY"
+  },
+  {
+    "code": "ANNADAAN_DINING_AREA",
+    "name": "Annadaan / Dining Area",
+    "category": "COMMUNITY"
+  },
+
+  { "code": "ASHRAM", "name": "Ashram", "category": "ACCOMMODATION" },
+  {
+    "code": "GUEST_ACCOMMODATION",
+    "name": "Guest Accommodation",
+    "category": "ACCOMMODATION"
+  },
+  {
+    "code": "RESIDENTIAL_SPIRITUAL_FACILITIES",
+    "name": "Residential Spiritual Facilities",
+    "category": "ACCOMMODATION"
+  },
+
+  {
+    "code": "DRINKING_WATER",
+    "name": "Drinking Water",
+    "category": "INFRASTRUCTURE"
+  },
+  { "code": "TOILETS", "name": "Toilets", "category": "INFRASTRUCTURE" },
+  {
+    "code": "SEPARATE_FACILITIES_MEN_WOMEN",
+    "name": "Separate Facilities for Men and Women",
+    "category": "INFRASTRUCTURE",
+    "description": "Separate, appropriate facilities for men and women."
+  },
+  {
+    "code": "SEATING_ARRANGEMENTS",
+    "name": "Seating Arrangements",
+    "category": "INFRASTRUCTURE"
+  },
+  { "code": "PARKING", "name": "Parking", "category": "INFRASTRUCTURE" },
+  {
+    "code": "ACCESSIBILITY_FACILITIES",
+    "name": "Accessibility Facilities",
+    "category": "INFRASTRUCTURE"
+  }
+]

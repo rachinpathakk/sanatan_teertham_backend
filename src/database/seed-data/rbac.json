@@ -1,0 +1,281 @@
+{
+  "permissions": [
+    {
+      "code": "users.read",
+      "description": "View user accounts and their roles"
+    },
+    {
+      "code": "users.manage",
+      "description": "Create staff accounts and activate or deactivate accounts"
+    },
+    {
+      "code": "users.assign_roles",
+      "description": "Change the roles assigned to a user"
+    },
+    {
+      "code": "roles.read",
+      "description": "View roles and permissions"
+    },
+    {
+      "code": "roles.manage",
+      "description": "Create, update and delete roles and their permissions"
+    },
+    {
+      "code": "audit_logs.read",
+      "description": "View the audit trail"
+    },
+    {
+      "code": "media.read",
+      "description": "Browse the public media library"
+    },
+    {
+      "code": "media.upload",
+      "description": "Upload images and documents to the media library"
+    },
+    {
+      "code": "media.manage",
+      "description": "Edit and delete media library files"
+    },
+    {
+      "code": "trustees.read",
+      "description": "View trustees and their terms"
+    },
+    {
+      "code": "trustees.manage",
+      "description": "Create and update trustees and their terms"
+    },
+    {
+      "code": "trust_documents.read",
+      "description": "View and download official trust documents"
+    },
+    {
+      "code": "trust_documents.manage",
+      "description": "Upload, update and archive official trust documents"
+    },
+    {
+      "code": "temples.read",
+      "description": "View temples, including unpublished ones"
+    },
+    {
+      "code": "temples.manage",
+      "description": "Create and update temples, their facilities, policies and schedules"
+    },
+    {
+      "code": "temples.change_status",
+      "description": "Change a temple's visitor availability (open, temporarily or permanently closed) and restore archived temples"
+    },
+    {
+      "code": "temples.delete",
+      "description": "Permanently delete a temple record that nothing references (records created by mistake)"
+    },
+    {
+      "code": "facilities.manage",
+      "description": "Manage the facility catalogue"
+    },
+    {
+      "code": "temple_development.read",
+      "description": "View every temple's development records: plan, milestones, updates, scope and budget"
+    },
+    {
+      "code": "temple_development.manage",
+      "description": "Edit a temple's development plan, scope and design principles"
+    },
+    {
+      "code": "temple_budgets.manage",
+      "description": "Set a temple's assigned budget and what money information is shown publicly"
+    },
+    {
+      "code": "temple_progress.manage",
+      "description": "Change a temple's development stage; write its milestones, progress updates and development photos"
+    },
+    {
+      "code": "design_principles.manage",
+      "description": "Manage the organisation's temple design principles"
+    },
+    {
+      "code": "donations.read",
+      "description": "View donations and their payment transactions"
+    },
+    {
+      "code": "donations.manage",
+      "description": "Record and confirm offline donations"
+    },
+    {
+      "code": "expenses.read",
+      "description": "View expenses"
+    },
+    {
+      "code": "expenses.manage",
+      "description": "Record, edit and remove expenses, and choose which are shown publicly"
+    },
+    {
+      "code": "expense_categories.manage",
+      "description": "Manage expense categories"
+    },
+    {
+      "code": "finance.read",
+      "description": "View the financial dashboard and reports"
+    },
+    {
+      "code": "events.read",
+      "description": "View events and announcements"
+    },
+    {
+      "code": "events.create",
+      "description": "Create events and announcements"
+    },
+    {
+      "code": "events.update",
+      "description": "Edit events and announcements, their guests and gallery"
+    },
+    {
+      "code": "events.publish",
+      "description": "Open and close registration and complete events"
+    },
+    {
+      "code": "events.cancel",
+      "description": "Cancel events"
+    },
+    {
+      "code": "events.delete",
+      "description": "Delete events and announcements without registrations"
+    },
+    {
+      "code": "event_registrations.read",
+      "description": "View event registrations"
+    },
+    {
+      "code": "event_registrations.manage",
+      "description": "Confirm, cancel and release event registrations"
+    },
+    {
+      "code": "event_payments.read",
+      "description": "View event payment transactions"
+    },
+    {
+      "code": "content.read",
+      "description": "View website pages and articles, including drafts"
+    },
+    {
+      "code": "content.manage",
+      "description": "Create and edit website pages, articles and categories"
+    },
+    {
+      "code": "content.publish",
+      "description": "Publish, unpublish and archive website content"
+    },
+    {
+      "code": "contact_inquiries.read",
+      "description": "View contact form submissions"
+    },
+    {
+      "code": "contact_inquiries.manage",
+      "description": "Update contact form submissions"
+    },
+    {
+      "code": "complaints.read",
+      "description": "View complaints and grievances"
+    },
+    {
+      "code": "complaints.manage",
+      "description": "Assign, update and resolve complaints"
+    }
+  ],
+  "roles": [
+    {
+      "code": "SUPER_ADMIN",
+      "name": "Super Admin",
+      "description": "Platform owner: everything, including users, roles and settings.",
+      "permissions": ["*"]
+    },
+    {
+      "code": "ADMIN",
+      "name": "Admin",
+      "description": "Runs day-to-day operations: events, temples and their development, website content and communication.",
+      "permissions": [
+        "users.read",
+        "users.manage",
+        "roles.read",
+        "audit_logs.read",
+        "media.read",
+        "media.upload",
+        "media.manage",
+        "trustees.read",
+        "trust_documents.read",
+        "temples.read",
+        "temples.manage",
+        "temples.change_status",
+        "facilities.manage",
+        "temple_development.read",
+        "temple_development.manage",
+        "temple_budgets.manage",
+        "temple_progress.manage",
+        "design_principles.manage",
+        "donations.read",
+        "expenses.read",
+        "expenses.manage",
+        "finance.read",
+        "events.read",
+        "events.create",
+        "events.update",
+        "events.publish",
+        "events.cancel",
+        "events.delete",
+        "event_registrations.read",
+        "event_registrations.manage",
+        "event_payments.read",
+        "content.read",
+        "content.manage",
+        "content.publish",
+        "contact_inquiries.read",
+        "contact_inquiries.manage",
+        "complaints.read",
+        "complaints.manage"
+      ]
+    },
+    {
+      "code": "ACCOUNTANT",
+      "name": "Accountant",
+      "description": "Financial records: donations, expenses and reports.",
+      "permissions": [
+        "media.read",
+        "media.upload",
+        "temples.read",
+        "temple_development.read",
+        "temple_budgets.manage",
+        "donations.read",
+        "donations.manage",
+        "expenses.read",
+        "expenses.manage",
+        "expense_categories.manage",
+        "finance.read",
+        "event_payments.read"
+      ]
+    },
+    {
+      "code": "PROJECT_MANAGER",
+      "name": "Project Manager",
+      "description": "Manages temple development progress: development status, milestones, progress updates and development photos.",
+      "permissions": [
+        "media.read",
+        "media.upload",
+        "temples.read",
+        "temple_development.read",
+        "temple_progress.manage"
+      ]
+    },
+    {
+      "code": "CONTENT_EDITOR",
+      "name": "Content Editor",
+      "description": "Manages website content: articles, categories and images.",
+      "permissions": [
+        "media.read",
+        "media.upload",
+        "media.manage",
+        "content.read",
+        "content.manage",
+        "content.publish"
+      ]
+    }
+  ]
+}
